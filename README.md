@@ -1,64 +1,94 @@
-# Customer Churn Prediction
+# 📊 Customer Churn Prediction
 
-## 🚀 Live Demo
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Random_Forest-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Pytest](https://img.shields.io/badge/Tests-Pytest_Passing-22C55E?style=flat-square&logo=pytest&logoColor=white)
 
-[Open Customer Churn Prediction App](https://customer-churn-prediction-uudta6ltrruggjnjopgxne.streamlit.app/)
+🚀 **Live Demo:** [Open Customer Churn Prediction App](https://customer-churn-prediction-uudta6ltrruggjnjopgxne.streamlit.app/)
 
-## Project Overview
+An end-to-end Machine Learning classification project predicting telecom customer churn using the **Telco Customer Churn** dataset, complete with exploratory data analysis, preprocessing pipelines, a trained Random Forest classifier, and an interactive **Streamlit** prediction web app.
 
-This project predicts whether a customer is likely to churn based on customer demographic and service-related information.
+---
 
-The project uses machine learning techniques to analyze customer data and build a predictive model for customer churn.
+## 📸 Screenshots
 
-## Dataset
+### Customer Input Form & Quick Demo Profiles
+![Customer Churn Prediction UI](images/demo.png)
 
-The project uses the Telco Customer Churn dataset.
+### Live Churn Prediction & Probability Output
+![Customer Churn Prediction Result](images/prediction-result.png)
 
-The dataset contains information about:
+---
 
-- Customer demographics
-- Account information
-- Services used
-- Contract details
-- Monthly and total charges
-- Customer churn status
+## ✨ Features
 
-## Technologies Used
+- **Interactive Streamlit Web App (`app.py`):** Enter demographic, service, contract, and billing details to predict churn risk in real time.
+- **1-Click Demo Profiles:** Instantly load a **High-Risk Customer** or **Low-Risk Customer** profile from the sidebar.
+- **Calibrated Confidence & Probability Bar:** Displays churn prediction alongside exact churn probability percentage.
+- **Complete ML Workflow (`Telco-Customer-Churn.ipynb`):** Data cleaning, EDA, feature engineering, preprocessing pipeline (`preprocessor.pkl`), and model evaluation (`best_model.pkl`).
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+---
 
-## Machine Learning
+## 🛠️ Technologies Used
 
-The project includes:
+- Python · Scikit-learn · Pandas · NumPy · Joblib · Streamlit · Matplotlib · Seaborn · Jupyter Notebook
 
-- Data preprocessing
-- Exploratory Data Analysis
-- Feature engineering
-- Model training
-- Model evaluation
-- Customer churn prediction
+---
 
-## Project Files
+## 📂 Project Structure
 
-- `Telco-Customer-Churn.ipynb` — Complete analysis and machine learning workflow
-- `Telco-Customer-Churn.csv` — Dataset
-- `best_model.pkl` — Trained machine learning model
-- `feature_names.pkl` — Feature names used by the model
-- `preprocessor.pkl` — Data preprocessing object
+```text
+Customer-Churn-Prediction/
+├── app.py                       # Interactive Streamlit prediction web app
+├── Telco-Customer-Churn.ipynb   # EDA, feature engineering & model training notebook
+├── Telco-Customer-Churn.csv     # Telco Customer Churn dataset
+├── best_model.pkl               # Trained Random Forest model
+├── preprocessor.pkl             # Serialized ColumnTransformer preprocessing pipeline
+├── feature_names.pkl            # Encoded feature names
+├── tests/
+│   └── test_churn.py            # Automated tests for model & predictions
+├── images/
+│   ├── demo.png                 # Streamlit UI screenshot
+│   └── prediction-result.png    # Prediction output screenshot
+├── pytest.ini                   # Pytest configuration
+├── requirements.txt             # Dependencies
+└── README.md                    # Documentation
+```
 
-## How to Run
+---
 
-1. Clone this repository.
-2. Install the required Python libraries.
-3. Open `Telco-Customer-Churn.ipynb` in Jupyter Notebook or VS Code.
-4. Run the notebook cells sequentially.
+## ⚙️ How to Run Locally
 
-## Objective
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/aleezaumer46/Customer-Churn-Prediction.git
+   cd Customer-Churn-Prediction
+   ```
 
-The main objective of this project is to identify customers who are likely to churn and demonstrate how machine learning can be used for customer retention analysis.
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Launch the Streamlit web app:**
+   ```bash
+   streamlit run app.py
+   ```
+
+4. *(Optional)* Open `Telco-Customer-Churn.ipynb` in Jupyter Notebook or VS Code to explore the full training & evaluation pipeline.
+
+---
+
+## 🧪 Running Tests
+
+```bash
+pytest -v
+```
+
+---
+
+## 👩‍💻 Author
+
+**Aleeza Umer** — BSAI Student | AI & Machine Learning Enthusiast  
+GitHub: [@aleezaumer46](https://github.com/aleezaumer46)
