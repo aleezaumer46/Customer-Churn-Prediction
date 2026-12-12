@@ -14,8 +14,8 @@ An end-to-end machine learning project that predicts whether a telecom customer 
 
 - **`Telco-Customer-Churn.ipynb`** — Data cleaning, exploratory analysis, feature engineering, and training/evaluating the Random Forest model on `Telco-Customer-Churn.csv`.
 - **`best_model.pkl` & `preprocessor.pkl`** — Saved scikit-learn classifier and `ColumnTransformer` pipeline so the web app uses the exact same preprocessing as training.
-- **`app.py`** — Streamlit interface where you can either fill in customer details manually or load a **High-Risk** / **Low-Risk** demo profile from the sidebar to see the churn prediction and probability.
-- **`tests/test_churn.py`** — Automated checks for model loading, prediction behavior, and the Streamlit UI.
+- **`app.py`** — Streamlit interface where you fill in customer details and immediately see the churn prediction and probability.
+- **`tests/test_churn.py`** — Automated checks testing real rows from `Telco-Customer-Churn.csv` and the Streamlit UI.
 
 ## Running locally
 
