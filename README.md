@@ -2,8 +2,6 @@
 
 An end-to-end machine learning project that predicts whether a telecom customer is likely to leave (churn) based on their demographics, contract type, services, and monthly/total charges.
 
-**Live demo:** [Open Streamlit App](https://customer-churn-prediction-uudta6ltrruggjnjopgxne.streamlit.app/)
-
 ## Screenshots
 
 ![Customer Churn Prediction Form](images/demo.png)
